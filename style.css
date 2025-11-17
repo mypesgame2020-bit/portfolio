@@ -1,0 +1,77 @@
+/* style.css — polished look for Avik's portfolio */
+
+/* Base */
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  color: #222;
+  background: linear-gradient(135deg, #e0eafc 0%, #174f9e 100%);
+  background-attachment: fixed;
+}
+
+/* Hero gradient */
+.hero {
+  background: linear-gradient(135deg, #1b2c62 0%, #f26310 100%);
+  color: #fff;
+}
+
+/* Avatar square */
+.avatar {
+  width: 140px;
+  height: 140px;
+  background: #0d6efd;
+  color: #fff;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  border-radius: 12px;
+  font-size: 42px;
+  box-shadow: 0 8px 18px rgba(13,110,253,0.18);
+}
+
+/* Skill card */
+.skill-card {
+  border: 1px solid #eef2ff;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(99,102,241,0.12);
+}
+
+/* Project card */
+.project-card {
+  border-left: 4px solid rgba(13,110,253,0.12);
+}
+
+/* About section card tweaks */
+section#about .card {
+  border-radius: 8px;
+  background: #ffffff;
+  border: 1px solid #eef2ff;
+}
+
+/* Small screens spacing */
+@media (max-width: 576px) {
+  .avatar { width: 120px; height: 120px; font-size: 34px; }
+  .hero .display-5 { font-size: 1.6rem; }
+}
+
+/* Footer small */
+footer { background: #fafafa; }
+
+/* Buttons */
+a.btn { font-weight: 600; }
+
+/* Minor spacing tweak */
+section { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+
+.profile-img {
+  width: 140px;
+  height: 160px;
+  object-fit: cover;
+  border-radius: 50%; /* Makes the image a circle */
+  border: 3px solid #253751;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.20);
+}
